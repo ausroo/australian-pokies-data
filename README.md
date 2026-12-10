@@ -18,6 +18,10 @@ Three small tables on 20 online pokies (slots) sites that take Australian player
 
 We copy each operator's own wording and record the date it was read. This is not real-money testing, and "not listed" means "not shown on public pages on the read date". The `review_url` column points to our review of each site, where the captured wording is shown; the files contain no operator links.
 
+- Every column is described in [`DATA_DICTIONARY.md`](DATA_DICTIONARY.md) and in the [Frictionless](https://frictionlessdata.io/) [`datapackage.json`](datapackage.json).
+- File checksums are in [`SHA256SUMS`](SHA256SUMS).
+- `python3 check_findings.py` recomputes every figure under Findings from the CSVs and checks both of the above. It exits non-zero on any mismatch.
+
 Full reports, weekly updates and column notes:
 
 - [Bonus terms report](https://ausroopokies.com/guides/bonus-terms-report/)

@@ -1,0 +1,274 @@
+{
+  "profile": "tabular-data-package",
+  "name": "australian-pokies-data",
+  "title": "Australian online pokies: bonus terms, sign-up credit and payments (2026)",
+  "description": "Three tables on 20 online pokies sites that take Australian players, copied from each operator's own pages. AusRoo shares ownership with 11 of the 20 (column shares_ownership_with_ausroo).",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "AusRoo",
+      "path": "https://ausroopokies.com/",
+      "role": "author"
+    }
+  ],
+  "homepage": "https://github.com/ausroo/australian-pokies-data",
+  "version": "2026.12.10",
+  "created": "2026-12-10",
+  "resources": [
+    {
+      "name": "australian-pokies-bonus-terms",
+      "path": "australian-pokies-bonus-terms.csv",
+      "title": "Welcome-bonus terms",
+      "description": "One row per site. Terms verified on the date in terms_verified.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "site",
+            "type": "string",
+            "description": "Site name as the operator writes it."
+          },
+          {
+            "name": "review_url",
+            "type": "string",
+            "description": "Our review of the site, where the captured wording is shown. Not an operator link."
+          },
+          {
+            "name": "turnover_multiplier",
+            "type": "number",
+            "description": "The multiple printed in the welcome-bonus terms (e.g. 3 for \"x3\")."
+          },
+          {
+            "name": "turnover_basis",
+            "type": "string",
+            "description": "What the multiple applies to, classified from the operator's own wording: balance-target = the balance must grow to the multiple before withdrawal; named-base = total bets must reach the multiple of an amount the terms name (e.g. deposit + bonus); ambiguous-base = an amount is named but not whether you bet it or grow the balance to it; unstated = a multiple with nothing saying what it multiplies."
+          },
+          {
+            "name": "turnover_wording_captured",
+            "type": "string",
+            "description": "The turnover wording as captured from the operator's page."
+          },
+          {
+            "name": "bonus_min_deposit_aud",
+            "type": "number",
+            "description": "Minimum deposit for the welcome bonus, AUD."
+          },
+          {
+            "name": "bonus_max_cashout_aud",
+            "type": "number",
+            "description": "Maximum withdrawal from the welcome bonus, AUD. Empty = not stated."
+          },
+          {
+            "name": "licence_authority_named",
+            "type": "string",
+            "description": "Licensing authority the site names on its own pages. Empty = none published."
+          },
+          {
+            "name": "payid",
+            "type": "boolean",
+            "description": "PayID shown as a payment method."
+          },
+          {
+            "name": "deposit_methods",
+            "type": "string",
+            "description": "Deposit methods shown, separated by \"; \"."
+          },
+          {
+            "name": "no_deposit_offer",
+            "type": "string",
+            "description": "Sign-up (no-deposit) offer as summarised from the operator's terms. Empty = none listed."
+          },
+          {
+            "name": "promotions_listed",
+            "type": "integer",
+            "description": "Number of promotions on the operator's promotions page on the read date."
+          },
+          {
+            "name": "pokies_studios",
+            "type": "integer",
+            "description": "Number of game studios offering pokies (slots) in the lobby on the read date."
+          },
+          {
+            "name": "terms_verified",
+            "type": "date",
+            "description": "Date the welcome-bonus terms were last read (YYYY-MM-DD)."
+          },
+          {
+            "name": "shares_ownership_with_ausroo",
+            "type": "boolean",
+            "description": "true = the site shares ownership with AusRoo (disclosure)."
+          },
+          {
+            "name": "bonus_max_win_aud",
+            "type": "number",
+            "description": "Maximum win from the welcome bonus, AUD. Empty = not stated."
+          }
+        ]
+      }
+    },
+    {
+      "name": "australian-pokies-sign-up-credit",
+      "path": "australian-pokies-sign-up-credit.csv",
+      "title": "Sign-up credit",
+      "description": "One row per site. Read date per row in read_on.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "site",
+            "type": "string",
+            "description": "Site name as the operator writes it."
+          },
+          {
+            "name": "review_url",
+            "type": "string",
+            "description": "Our review of the site. Not an operator link."
+          },
+          {
+            "name": "captured",
+            "type": "string",
+            "description": "true = a sign-up offer was read; false = no offer could be read; \"none listed\" = the site lists no sign-up offer."
+          },
+          {
+            "name": "sign_up_credit_aud",
+            "type": "number",
+            "description": "Free credit or chip value on sign-up, AUD."
+          },
+          {
+            "name": "credit_kind",
+            "type": "string",
+            "description": "credit or chips, as the operator names it."
+          },
+          {
+            "name": "balance_target_aud",
+            "type": "number",
+            "description": "Balance the credit must reach before any withdrawal, AUD. Empty when the rule is a turnover instead."
+          },
+          {
+            "name": "turnover_rule_wording",
+            "type": "string",
+            "description": "The turnover rule as worded by the operator, when the rule is a turnover."
+          },
+          {
+            "name": "max_cash_out_aud",
+            "type": "number",
+            "description": "Most that can be withdrawn from the sign-up credit, AUD."
+          },
+          {
+            "name": "cash_out_becomes_deposit",
+            "type": "boolean",
+            "description": "true = the terms say the withdrawal is put back in the player's wallet as a deposit. Empty = not stated."
+          },
+          {
+            "name": "withdrawal_rule_wording",
+            "type": "string",
+            "description": "The withdrawal rule as captured from the operator's page."
+          },
+          {
+            "name": "read_on",
+            "type": "date",
+            "description": "Date the offer was read (YYYY-MM-DD)."
+          },
+          {
+            "name": "shares_ownership_with_ausroo",
+            "type": "boolean",
+            "description": "true = the site shares ownership with AusRoo (disclosure)."
+          }
+        ]
+      }
+    },
+    {
+      "name": "australian-pokies-payments-studios",
+      "path": "australian-pokies-payments-studios.csv",
+      "title": "Payment methods and game studios on public pages",
+      "description": "One row per site. \"Not listed\" means not shown on public pages on the read date; empty = the site could not be read.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "site",
+            "type": "string",
+            "description": "Site name as the operator writes it."
+          },
+          {
+            "name": "review_url",
+            "type": "string",
+            "description": "Our review of the site. Not an operator link."
+          },
+          {
+            "name": "read_date",
+            "type": "date",
+            "description": "Date the public pages were read (YYYY-MM-DD)."
+          },
+          {
+            "name": "read_status",
+            "type": "string",
+            "description": "read, or unread with the reason (login = pages need an account; blocked = site refused the read)."
+          },
+          {
+            "name": "methods_on_public_pages",
+            "type": "string",
+            "description": "Payment methods shown on public pages, separated by \"; \"."
+          },
+          {
+            "name": "paypal_listed",
+            "type": "boolean",
+            "description": "PayPal shown on public pages."
+          },
+          {
+            "name": "neosurf_listed",
+            "type": "boolean",
+            "description": "Neosurf shown on public pages."
+          },
+          {
+            "name": "aristocrat_listed",
+            "type": "boolean",
+            "description": "Aristocrat titles shown in the public lobby."
+          },
+          {
+            "name": "jili_listed",
+            "type": "boolean",
+            "description": "JILI titles shown in the public lobby."
+          },
+          {
+            "name": "mega888_listed",
+            "type": "boolean",
+            "description": "Mega888 shown in the public lobby."
+          },
+          {
+            "name": "pg_soft_listed",
+            "type": "boolean",
+            "description": "PG Soft titles shown in the public lobby."
+          },
+          {
+            "name": "welcome_bonus_min_deposit_aud",
+            "type": "number",
+            "description": "Minimum deposit for the welcome bonus, AUD."
+          },
+          {
+            "name": "licence_authority_named",
+            "type": "string",
+            "description": "Licensing authority the site names on its own pages. Empty = none published."
+          },
+          {
+            "name": "shares_ownership_with_ausroo",
+            "type": "boolean",
+            "description": "true = the site shares ownership with AusRoo (disclosure)."
+          }
+        ]
+      }
+    }
+  ]
+}
