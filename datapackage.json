@@ -2,7 +2,7 @@
   "profile": "tabular-data-package",
   "name": "australian-pokies-data",
   "title": "Australian online pokies: bonus terms, sign-up credit and payments (2026)",
-  "description": "Three tables on 20 online pokies sites that take Australian players, copied from each operator's own pages. AusRoo shares ownership with 11 of the 20 (column shares_ownership_with_ausroo).",
+  "description": "Three tables on 20 online pokies sites that take Australian players, copied from each operator's own pages. AusRoo shares ownership with 6 of the 20 (column shares_ownership_with_ausroo).",
   "licenses": [
     {
       "name": "CC-BY-4.0",

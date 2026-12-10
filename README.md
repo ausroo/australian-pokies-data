@@ -32,7 +32,7 @@ Dated snapshots: Zenodo DOI [10.5281/zenodo.23009498](https://doi.org/10.5281/ze
 
 ## Disclosure
 
-AusRoo is a commercial comparison site. It shares ownership with 11 of the 20 sites in these tables (the `shares_ownership_with_ausroo` column marks them) and earns referral fees from others. The figures are copied from each site's own terms either way.
+AusRoo is a commercial comparison site. It shares ownership with 6 of the 20 sites in these tables (the `shares_ownership_with_ausroo` column marks them) and earns referral fees from others. The figures are copied from each site's own terms either way.
 
 ## Licence
 
